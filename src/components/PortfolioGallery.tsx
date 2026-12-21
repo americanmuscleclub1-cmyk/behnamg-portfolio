@@ -83,7 +83,7 @@ export function PortfolioGallery({
           <div
             role="tablist"
             aria-label={t.workEyebrow}
-            className="flex flex-wrap items-center gap-1 p-1.5 rounded-full glass-surface"
+            className="flex flex-nowrap items-center gap-1 p-1.5 rounded-full glass-surface max-w-full overflow-x-auto no-scrollbar"
           >
             {CATEGORIES.map((category) => {
               const active = filter === category.id;
