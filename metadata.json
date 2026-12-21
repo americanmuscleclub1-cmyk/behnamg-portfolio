@@ -1,0 +1,6 @@
+{
+  "name": "آرمان راد — پورتفولیو طراحی و توسعه وب",
+  "description": "لندینگ پیج پورتفولیوی طراحی محصول، رابط کاربری و توسعه فرانت‌اند با گالری تعاملی نمونه‌کارها، لایت‌باکس تمام‌صفحه و تجربه کاربری ریسپانسیو.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
